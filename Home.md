@@ -56,14 +56,14 @@ var options = {
 <br>
 Upon the application startup, Node-RED server will be available to access on *http://localhost:22081/red* 
 
-![image](./images/usecases/node-red-startup.png)
+![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node-red-startup.png)
 
 # Usage examples
 ## Inject filter condition in GET calls
 Consider there is a loopback model called `CountryCode` and an API `/countryCodes` is exposed. This API returns list of country codes setup in the application. Now suppose there is a need to add restrictions on the list of country codes returned by this service at run time. This use case can be easily achieved by adding following Node-RED flow. This does not require any code change in the actual API.
 
 
-![image](./images/usecases/add-filter-in-get.png)
+![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/add-filter-in-get.png)
 
 
 
@@ -72,9 +72,9 @@ Following table illustrates each node in the above diagram -
 ------------------------------------
 | Node | Configuration details|
 | ------| ------- |
-|![image](./images/usecases/node1-add-filter-in-get.png)|![image](./images/usecases/node1-details-add-filter-in-get.png)|
-|![image](./images/usecases/node2-add-filter-in-get.png)|![image](./images/usecases/node2-details-add-filter-in-get.png)|
-|![image](./images/usecases/node3-add-filter-in-get.png)|![image](./images/usecases/node3-details-add-filter-in-get.png)|
+|![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node1-add-filter-in-get.png)|![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node1-details-add-filter-in-get.png)|
+|![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node2-add-filter-in-get.png)|![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node2-details-add-filter-in-get.png)|
+|![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node3-add-filter-in-get.png)|![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node3-details-add-filter-in-get.png)|
 
 
 

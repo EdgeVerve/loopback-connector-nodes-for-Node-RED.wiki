@@ -83,16 +83,15 @@ Consider there is a need to observe APIs being accessed and log the information 
 
 Such an use case can be achieved by using asynchronous loopback observer. The following flow attaches an observer hook on `access` of `PersistedModel`. So this Node-RED flow will get called on accessing models which has `base` as `PersistedModel`.
 
-![image](./images/usecases/asyc-observe-access.png)
+![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/asyc-observe-access.png)
 
 Following table illustrates individual node settings -
 
 -----------------------------------------------------------------------------
 | Node  | Configuration details                                              |
 | ------| ------------------------------------------------------------------ |
-|![image](./images/usecases/node1-asyc-observe-access.png)|![image](./images/usecases/node1-details-asyc-observe-access.png)|
-|![image](./images/usecases/node2-asyc-observe-access.png)|![image](./images/usecases/node2-details-asyc-observe-access.png)|
-
+|![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node1-asyc-observe-access.png)|![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node1-details-asyc-observe-access.png)|
+|![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node2-asyc-observe-access.png)|![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node2-details-asyc-observe-access.png)|
 
 
 

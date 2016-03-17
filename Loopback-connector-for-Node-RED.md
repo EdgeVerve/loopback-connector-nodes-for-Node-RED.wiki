@@ -30,7 +30,8 @@ or
 
 npm install git+git@github.com:EdgeVerve/loopback-connector-nodes-for-Node-RED.git`
 
-``
+```
+
 ## Starting Node-RED from within loopback application
 Add a new boot script in your loopback application with following code in it -
 ```

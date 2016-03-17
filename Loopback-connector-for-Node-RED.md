@@ -24,28 +24,19 @@ This project provides following nodes
 # Getting started
 ## Installation
 ```
-### Install this node module 
+npm install loopback-connector-nodes-for-Node-RED
 ```
-npm install git+https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED.git 
-
-or
-
-npm install git+git@github.com:EdgeVerve/loopback-connector-nodes-for-Node-RED.git
-
-```
-### Start Node-RED Server from loopback application
-In your loopback application simply add a new boot script with following code in it
-
+## Starting Node-RED from within loopback application
+Add a new boot script in your loopback application with following code in it -
 ```
 var nodeRed = require("loopback-connector-nodes-for-Node-RED");
 
 module.exports = function(server, callback) {
     nodeRed.start({port:22081}, function() {
-        callback();
+	callback();
     })
 }
 ```
-Upon the application startup, Node-RED server will be available to access on http://localhost:22081/red. 
 
 You can also specify following options while starting Node-RED
 
@@ -62,6 +53,11 @@ var options = {
 }
 // Please see default settings.js file in node_modules/node-red for other options for settings.
 ```
+<br>
+Upon the application startup, Node-RED server will be available to access on *http://localhost:22081/red* 
+
+![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node-red-startup.png)
+
 # Usage examples
 ## Inject filter condition in GET calls
 Consider there is a loopback model called `CountryCode` and an API `/countryCodes` is exposed. This API returns list of country codes setup in the application. Now suppose there is a need to add restrictions on the list of country codes returned by this service at run time. This use case can be easily achieved by adding following Node-RED flow. This does not require any code change in the actual API.
@@ -96,3 +92,8 @@ Following table illustrates individual node settings -
 | ------| ------------------------------------------------------------------ |
 |![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node1-asyc-observe-access.png)|![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node1-details-asyc-observe-access.png)|
 |![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node2-asyc-observe-access.png)|![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node2-details-asyc-observe-access.png)|
+
+
+
+
+

@@ -96,8 +96,3 @@ Following table illustrates individual node settings -
 | ------| ------------------------------------------------------------------ |
 |![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node1-asyc-observe-access.png)|![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node1-details-asyc-observe-access.png)|
 |![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node2-asyc-observe-access.png)|![image](https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED/blob/master/documentation/images/usecases/node2-details-asyc-observe-access.png)|
-
-
-
-
-

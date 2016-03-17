@@ -24,8 +24,13 @@ This project provides following nodes
 # Getting started
 ## Installation
 ```
-npm install loopback-connector-nodes-for-Node-RED
-```
+npm install git+https://github.com/EdgeVerve/loopback-connector-nodes-for-Node-RED.git 
+
+or
+
+npm install git+git@github.com:EdgeVerve/loopback-connector-nodes-for-Node-RED.git`
+
+``
 ## Starting Node-RED from within loopback application
 Add a new boot script in your loopback application with following code in it -
 ```
